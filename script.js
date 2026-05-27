@@ -9,7 +9,7 @@ const errorMsg = document.getElementById("errorMsg")
 async function getWeather() {
   console.log("button clicked")
   const city = cityInput.value
-  const apiKey ="37c64d33784dd363192483b331f75ade"
+  const apiKey ="468356213f903a5654a36fbc2a204978"
 
   try {
     const response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`)
