@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather app</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body>
+    <div class="container">
+    <!-- header -->
+    <div class="weather">
+        <h1>Weather App</h1>
+    </div>
+    <!-- search bar -->
+    <div class="search">
+        <input type="text" id="cityInput" placeholder="serach city.....">
+        <button id="searchBtn">Search</button>
+    </div>
+    <!-- weather card(hidden until search) -->
+    <div class="weather-card" id="weatherCard">
+        <h2 id="cityName">Kerala,IN</h2>
+        <div class="temp-section">
+            <!-- <img id="weatherIcon" src=" alt="icon"> -->
+            <i class="fa-solid fa-cloud-moon fa-bounce" style="color: rgb(255, 212, 59);"></i>
+            <span id="temperature">32°C</span>
+        </div>
+        <p id="description">Sunny</p>
+        <!-- start cards -->
+        <div class="stats">
+            <div class="stat">
+                <span class="label">Humidity</span>
+                <span id="humidity">72°C</span>
+            </div>
+            <div class="stat">
+                <span class="label">Wind</span>
+                <span id="wind">14km/h</span>
+            </div>
+            <div class="stat">
+                <span class="label">Feels Like</span>
+                <span id="feelsLike">35°C</span>
+            </div>
+        </div>
+    </div>
+    <!-- errror message -->
+    <div class="error" id="errorMsg">City not found.please try again </div>
+</div>
+    <script src="script.js"></script>
+</body>
+
+</html>
